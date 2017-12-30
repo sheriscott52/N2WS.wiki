@@ -1,0 +1,1 @@
+Forget to keep important screenshots? Don’t worry when [EBS snapshot scheduler](https://n2ws.com/blog/5-top-considerations-in-ebs-snapshot-automation.html) is there to help you anytime and anywhere. This one technique can easily capture essential snapshots automatically and reminds you of the stored data immediately once done. To know more about it’s working, contact us now. 
